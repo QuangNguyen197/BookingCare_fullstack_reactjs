@@ -1,0 +1,22 @@
+.preview-image-container {
+  .inputImage {
+    border-radius: 3px;
+    padding: 5px;
+    background: #ddd;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+  .preview-image {
+    border: 1px solid #ddd;
+    height: 50px;
+    width: 100%;
+    background: center center no-repeat;
+    background-size: contain;
+    cursor: pointer;
+  }
+}

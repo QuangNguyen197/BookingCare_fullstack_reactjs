@@ -1,0 +1,175 @@
+.slick-prev:before,
+.slick-next:before {
+  font-family: FontAwesome !important;
+  color: red !important;
+}
+
+.slick-prev {
+  z-index: 1000 !important;
+  height: 48px !important;
+  width: 44px !important;
+  left: -10px !important;
+  background: #fff !important;
+  border: 2px solid #d7d7d7 !important;
+
+  &:hover {
+    background: #a49d9d !important;
+  }
+}
+
+.slick-next {
+  z-index: 1000 !important;
+  height: 48px !important;
+  width: 44px !important;
+  right: -10px !important;
+  background: #fff !important;
+  border: 2px solid #d7d7d7 !important;
+
+  &:hover {
+    background: #a49d9d !important;
+  }
+}
+
+.section-share {
+  &.section-specialty {
+    background: #f5f5f5;
+  }
+  &.section-outstanding-doctor {
+    background-image: url("../../assets/outstandDoctor/background.png");
+  }
+  &.section-about {
+    height: 500px !important;
+    background-image: url("../../assets/about/about-background.png");
+  }
+
+  .section-body {
+    .section-customize {
+      .bg-image {
+        width: 370px;
+        height: 298px;
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: #eee;
+
+        &.section-specialty {
+          background-image: url("../../assets/specialty/co-xuong-khop.png");
+        }
+
+        &.section-medFacility {
+          background-image: url("../../assets/medFacility/choray.jpg");
+        }
+
+        &.section-outstanding-doctor {
+          // background-image: url("../../assets/outstandDoctor/doctor.jpg");
+          width: 120px;
+          height: 120px;
+          border-radius: 50%;
+        }
+
+        &.section-handbook {
+          background-image: url("../../assets/handBook/handBook.jpg");
+        }
+      }
+      .bg-title {
+        text-align: center;
+        font-size: 18.5px;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+.slick-disabled {
+  display: none !important;
+}
+
+.section-share {
+  height: 500px;
+
+  .section-container {
+    margin: 0 100px;
+    display: flex;
+    flex-direction: column;
+
+    .section-header {
+      height: 60px;
+      margin-bottom: 30px;
+      padding-top: 30px;
+
+      .title-section {
+        font-size: 22px;
+        font-weight: 600;
+      }
+      .btn-section {
+        float: right;
+        padding: 10px 15px;
+        outline: none;
+        border: none;
+        display: block;
+        color: #34929e;
+        text-transform: uppercase;
+        background: #ebebeb;
+        cursor: pointer;
+
+        &:hover {
+          color: #fff;
+          background: #f7d800;
+        }
+      }
+    }
+  }
+}
+
+.section-outstanding-doctor {
+  .outer-bg {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  .section-customize {
+    padding: 5px;
+    cursor: pointer;
+
+    .customize-border {
+      padding: 80px;
+    }
+  }
+}
+
+.section-about {
+  padding: 0 100px;
+  .section-about-header {
+    padding: 20px 10px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+  }
+  .section-about-content {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    .content-left {
+      width: 60%;
+      iframe {
+        border-radius: 10px;
+      }
+    }
+    .content-right {
+      width: 40%;
+      p {
+        text-align: justify;
+        font-style: italic;
+        padding: 15px;
+      }
+    }
+  }
+}
+
+.home-footer {
+  text-align: center;
+  padding-top: 8px;
+  a {
+    text-decoration: none;
+  }
+}
